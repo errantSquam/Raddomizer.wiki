@@ -12,240 +12,240 @@ Documented by Radd
 
 ## Unit Locations by Chapter
 ### bmap202
-Ryan 0XA7
+Ryan 0xA7
 
 
 ### bmap203
-Luke 0XB3
+Luke 0xB3
 
-Rody 0X10B
+Rody 0x10B
 
 
 ### bmap204
-Caeda 0X1D3
+Caeda 0x1D3
 
-Wrys 0X22B
+Wrys 0x22B
 
-Gordin 0X90B
+Gordin 0x90B
 
-Athena 0X963
+Athena 0x963
 
 
 ### bmap205
-Merric 0X73B
+Merric 0x73B
 
 
 ### bmap206
-Cecil 0X993, 0X4C3
+Cecil 0x993, 0x4C3
 
-Draug 0X9EB
+Draug 0x9EB
 
-Ogma 0X51B
+Ogma 0x51B
 
 
 ### bmap207
-Cain 0XD27
+Cain 0xD27
 
-Est 0X647
+Est 0x647
 
 
 ### bmap208
-Marth 0X67
+Marth 0x67
 
 
 ### bmap103
-Wrys 0X5F3
+Wrys 0x5F3
 
 
 ### bmap106
-Caesar 0X3BF
+Caesar 0x3BF
 
-Radd 0X4C7
+Radd 0x4C7
 
 
 ### bmap110
-Horace 0X5C7
+Horace 0x5C7
 
 
 ### bmap113
-Athena 0X787
+Athena 0x787
 
 
 ### bmap116
-Katarina 0X2B7
+Katarina 0x2B7
 
 
 ### bmap001
-Malliesia 0XA83
+Malliesia 0xA83
 
-Arran 0X13B
+Arran 0x13B
 
-Draug 0X193
+Draug 0x193
 
-Gordin 0X1EB
+Gordin 0x1EB
 
 
 ### bmap002
-Cord 0XBBF
+Cord 0xBBF
 
-Warren 0XAB7
+Warren 0xAB7
 
-Catria 0XB67
+Catria 0xB67
 
-Linde 0XC17
+Linde 0xC17
 
 
 ### bmap003
-Matthis 0X953
+Matthis 0x953
 
-Julian 0XED3
+Julian 0xED3
 
-Bord 0XF2B
+Bord 0xF2B
 
-Palla 0XE7B
+Palla 0xE7B
 
 
 ### bmap004
-Caeda 0XE3F
+Caeda 0xE3F
 
-Castor 0XDE7
+Castor 0xDE7
 
-Sirius 0XACF
+Sirius 0xACF
 
-Yubello 0XF47
+Yubello 0xF47
 
-Yumina 0XEEF
+Yumina 0xEEF
 
-Ogma 0XE97
+Ogma 0xE97
 
 
 ### bmap005
-Rickard 0X13E7
+Rickard 0x13E7
 
-Barst 0X1497
+Barst 0x1497
 
 
 ### bmap006
-Samto 0X987
+Samto 0x987
 
-Norne 0X10BF
+Norne 0x10BF
 
-Frey 0X1067
+Frey 0x1067
 
-Rickard 0X100F
+Rickard 0x100F
 
-Wendell 0XFB7
+Wendell 0xFB7
 
 
 ### bmap007
-Feena 0XD2B
+Feena 0xD2B
 
-Navarre 0XCD3
+Navarre 0xCD3
 
 
 ### bmap008
-Jeorge 0X10D7
+Jeorge 0x10D7
 
-Roger 0XAFF
+Roger 0xAFF
 
-Bantu 0X1187
+Bantu 0x1187
 
-Cain 0X11DF
+Cain 0x11DF
 
 
 ### bmap009
-Etzel 0X9BB
+Etzel 0x9BB
 
-Minerva 0XE8B
+Minerva 0xE8B
 
 
 ### bmap010
-Elrean 0X47B
+Elrean 0x47B
 
-Merric 0X102B
+Merric 0x102B
 
-Dice 0X1083
+Dice 0x1083
 
-Malice 0X10DB
+Malice 0x10DB
 
 
 ### bmap011
-Jake 0X1173
+Jake 0x1173
 
 
 ### bmap012
-Leiden 0XEAF
+Leiden 0xEAF
 
-Belf 0XE57
+Belf 0xE57
 
-Robert 0XDFF
+Robert 0xDFF
 
-Daross 0X827
+Daross 0x827
 
 
 ### bmap013
-Beck 0XD8F
+Beck 0xD8F
 
 
 ### bmap014
-Tiki 0X140B
+Tiki 0x140B
 
 
 ### bmap015
-Abel 0X503
+Abel 0x503
 
-Dolph 0X168B
+Dolph 0x168B
 
-Est 0X1633
+Est 0x1633
 
 
 ### bmap016
-Astram 0X1073
+Astram 0x1073
 
-Macellan 0X101B
+Macellan 0x101B
 
 
 ### bmap017
-Sheena 0X453
+Sheena 0x453
 
-Samson 0X4AB
+Samson 0x4AB
 
-Frost 0X110B
+Frost 0x110B
 
-Tomas 0X10B3
+Tomas 0x10B3
 
 
 ### bmap019
-Wolf 0X130B
+Wolf 0x130B
 
-Sedgar 0X11AB
+Sedgar 0x11AB
 
-Vyland 0X1EBB
+Vyland 0x1EBB
 
-Roshea 0X1153
+Roshea 0x1153
 
 
 ### bmap020
-Midia 0X158F
+Midia 0x158F
 
 
 ### bmap021
-Michalis 0XEE3
+Michalis 0xEE3
 
-Ymir 0XE8B
+Ymir 0xE8B
 
 
 ### bmap022
-Nagi 0X14EB
+Nagi 0x14EB
 
 
 ### bmap024
-Elice 0X67B
+Elice 0x67B
 
-Nyna 0X623
+Nyna 0x623
 
-Maria 0X6D3
+Maria 0x6D3
 
-Lena 0X72D
+Lena 0x72D
 
 
