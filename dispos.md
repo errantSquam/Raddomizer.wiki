@@ -20,7 +20,7 @@ Ryan 0xA7
 ### bmap203
 ```
 Luke 0xB3
-Rody 0x10B
+Roderick 0x10B
 ```
 ### bmap204
 ```
@@ -95,8 +95,8 @@ Palla 0xE7B
 Caeda 0xE3F
 Castor 0xDE7
 Sirius 0xACF
-Yubello 0xF47
-Yumina 0xEEF
+Jubelo 0xF47
+Yuliya 0xEEF
 Ogma 0xE97
 ```
 ### bmap005
@@ -106,7 +106,7 @@ Barst 0x1497
 ```
 ### bmap006
 ```
-Samto 0x987
+Samuel 0x987
 Norne 0x10BF
 Frey 0x1067
 Rickard 0x100F
@@ -131,7 +131,7 @@ Minerva 0xE8B
 ```
 ### bmap010
 ```
-Elrean 0x47B
+Arlen 0x47B
 Merric 0x102B
 Dice 0x1083
 Malice 0x10DB
@@ -142,10 +142,10 @@ Jake 0x1173
 ```
 ### bmap012
 ```
-Leiden 0xEAF
+Reiden 0xEAF
 Belf 0xE57
-Robert 0xDFF
-Daross 0x827
+Roberto 0xDFF
+Darros 0x827
 ```
 ### bmap013
 ```
