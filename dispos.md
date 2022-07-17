@@ -4,7 +4,7 @@ Documented by Radd
 *Units have 88 bytes*
 - 0 N/A
 - 1 Character ID
-- 2 Class
+- 3 Class
 - 16 Inventory Slot 1
 - 20 Inventory Slot 2
 - 24 Inventory Slot 3
