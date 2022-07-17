@@ -1,6 +1,8 @@
+The Raddomizer wiki is reserved for FE12/New Mystery of the Emblem documentation. 
+
 ## Documentation
 
-Use the sidebar or click the following links:
+ALL files in FE12 are compressed in LZ10 format! Please decompress them first if you would like to edit them.
 
 FE12Data.bin
 
