@@ -207,7 +207,8 @@ Documented by Radd.
 	- Repeat 30 times
 	
 -------------------------------- Class Slot Chapter Order--------------------------------
-*Every chapter starts out on a different place
+
+*Every chapter starts out on a different place*
 - Prologue 1
 - Prologue 2
 - Prologue 3
