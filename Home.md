@@ -25,3 +25,19 @@ D0000000 00000000
 ```
 
 Please replace "xx" with the appropriate pointer in Item Pointers.
+
+Relevant pointers for starshards:
+```
+0x76 Aquarius
+0x77 Pisces
+0x78 Aries
+0x79 Taurus
+0x7A Gemini
+0x7B Cancer
+0x7C Leo
+0x7D Virgo
+0x7E Libra
+0x7F Scorpio
+0x80 Sagittarius
+0x81 Capricorn
+```
