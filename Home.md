@@ -8,9 +8,9 @@ ALL files in FE12 are compressed in **LZ10 format!** Please decompress them firs
 
 [dispos](https://github.com/eLTehh/Raddomizer/wiki/dispos)
 
-Item Pointers
+[Item Pointers](https://github.com/eLTehh/Raddomizer/wiki/Item-Pointers)
 
-Class Pointers
+[Class Pointers](https://github.com/eLTehh/Raddomizer/wiki/Class-Pointers)
 
 ## Helpful Action Replay Codes
 
