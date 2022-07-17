@@ -1,6 +1,6 @@
 Documented by Radd.
 
--------------------------------- FE12Data.bin --------------------------------
+## Data Structure
 - Characters
 	- Starts at 0x20
 	- 92 bytes
@@ -206,7 +206,7 @@ Documented by Radd.
 		
 	- Repeat 30 times
 	
--------------------------------- Class Slot Chapter Order--------------------------------
+## Class Slot Chapter Order
 
 *Every chapter starts out on a different place*
 - Prologue 1
