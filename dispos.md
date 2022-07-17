@@ -11,6 +11,8 @@ Documented by Radd
 - 28 Inventory Slot 4
 
 ## Unit Locations by Chapter
+Note: Cecil has two pointers
+
 ### bmap202
 **Ryan** 0xA7
 
