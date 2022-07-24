@@ -11,7 +11,7 @@ Documented by Radd
 - 28 Inventory Slot 4
 
 ## Unit Locations by Chapter
-*Note: Cecil has two pointers*
+*Note: Some units have two pointers*
 
 ### bmap202
 ```
@@ -24,8 +24,8 @@ Roderick 0x10B
 ```
 ### bmap204
 ```
-Caeda 0x1D3
-Wrys 0x22B
+Caeda 0x1D3, 0x5F3
+Wrys 0x22B, 0x64B
 Gordin 0x90B
 Athena 0x963
 ```
@@ -85,7 +85,7 @@ Linde 0xC17
 ```
 ### bmap003
 ```
-Matthis 0x953
+Matthis 0x953, 0x9AB
 Julian 0xED3
 Bord 0xF2B
 Palla 0xE7B
@@ -101,7 +101,7 @@ Ogma 0xE97
 ```
 ### bmap005
 ```
-Rickard 0x13E7
+Rickard 0x13E7, 0x143F
 Barst 0x1497
 ```
 ### bmap006
