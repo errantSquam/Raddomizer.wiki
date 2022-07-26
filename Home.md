@@ -26,6 +26,15 @@ D0000000 00000000
 
 Please replace "xx" with the appropriate pointer in Item Pointers.
 
+Relevant pointers for ballistae:
+```
+0x3D Arrowspate
+0x3E Stonehoist
+0x3F Hoistflamme
+0x40 Thunderbolt
+0x41 Pachyderm
+```
+
 Relevant pointers for starshards:
 ```
 0x76 Aquarius
