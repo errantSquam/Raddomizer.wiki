@@ -247,3 +247,84 @@ Documented by Radd.
 - Chapter 13x
 - Chapter 16x
 - Chapter 20x
+
+##Item Byte Data
+[Documented by Elbein.](https://github.com/eLTehh/Raddomizer/issues/10)
+
+Item Type
+
+- 00: Sword
+- 01: Lance
+- 02: Axe
+- 03: Bow
+- 04: Tome
+- 05: Staff
+- 06: Dragonstone
+- 07: Ballista
+
+Effectiveness:
+
+- vs Dragons: 01
+- vs Armored: 04
+- vs Mercenary + Hero: 80
+- vs Armored + Mounted: 14
+- vs Dragons + Medeus: 03
+- vs Mounted: 10
+- vs Flying: 20
+- vs Ballista: 08
+- vs Dragons? (duplicate?): 40
+- On Divinestone. How is it different from Wyrmslayer and Dragonpike?
+
+Ability 1
+
+- Devil: 40
+- Magical/Levin: 04
+- Brave: 02
+- Use effect: 01 (Example: use Hauteclere to restore 10 HP. Use Parthia to increase Res by 7)
+- Unable to double(?): 08 (On Swarm, Meteor, Arrowspate, Stonehoist, Hoistflamme and Pachyderm)
+- ??: 0C (On Thunderbolt)
+
+Ability 2
+
+- ??: 04 (On Imuhullu)
+- ??: 08 (On Starlight)
+- Magic Immunity(?): 40 (On Magestone and Mage Breaths)
+
+Ability 3
+
+Ability 4
+
+- ??: 14 (On Falchion)
+- ??: 18 (On Imuhullu)
+- ??: 04 (On Starlight)
+- ??: 10 (On Fire Breaths, Ice Breaths, Mage Breaths, and Dark Breath)
+
+Ability 5
+
+- ??: 18 (On Falchion)
+- ??: 10 (On Mercurius, Gradivus, and Parthia)
+
+Ability 6
+
+- ??: 01 (On Nosferatu)
+- ??: 08 (On Glower)
+
+Ability 7
+
+- ??: 08 (Rapier Lock)
+- ??: 04 (Falchion Lock)
+- ??: 20 (Wing Spear Lock)
+- ??: 01 (Aura Lock)
+- ??: 02 (Excalibur Lock)
+
+Ability 8
+
+- Treasure(?): 40 (On Falchion, Mercurius, Gradivus, Hauteclere, Parthia, Starlight, Firestone, Icestone, Wyvernstone.)
+- ??: 48 (On Nosferatu)
+- ??: 60 (On Swarm, Meteor, Imuhullu, all Ballistae, and all Breaths)
+- ??: 20 (On Glower)
+- ??: 48 (On Aura)
+- ??: 44 (On Excalibur)
+- ??: 08 (On Lady Sword)
+- ??: 41 (On Divinestone)
+
